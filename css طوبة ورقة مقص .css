@@ -1,0 +1,44 @@
+body{
+    background-image: url(rock-paper-scissors-game-isolated-on-white-background-photo.jpg);
+    background-repeat: no-repeat;
+    background-position:right 30px ;
+    background-position: left 1px;
+    background-color: rgb(27, 27, 27);
+}
+.title{
+    font-size: x-large;
+    font-weight: bold;
+   padding: left 900px;
+   color: azure;
+}
+.rock{
+    background-image: url(O11IP.jpg);
+    padding: 90px;
+    background-position: center;
+
+    
+}
+.paper{
+    background-image: url(1000_F_221314783_fNq0RZ4YD9OMBIawU7a7ZkqoBnE2xHiT.jpg);
+    padding: 90px;
+    background-position: center;
+}
+.sissor{
+    background-image: url(OIP.jpg);
+    background-position: center;
+    padding: 90px;
+    background-repeat: no-repeat;
+}
+.tie{
+    background-image: url(OIP\ \(2\).jpg);
+    padding: 90px;
+    
+   
+    
+}
+.hophop{
+    color: #b6f8f5;
+    font-weight: bolder;
+    font-size: xx-large;
+    break-inside: auto;
+}
